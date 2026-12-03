@@ -384,8 +384,92 @@ margin-right: 160px;
     font-weight: 500;
     color: #5a596c;
 }
+/* +++++++++++++++++++++++++++++++++ */
+.harmony-section {
+    background-color: #f4f2fc;
+    padding: 72px 0;
+}
 
+.harmony-grid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 36px;
+}
 
+.harmony-content {
+    flex: 0 0 47%;
+}
+
+.harmony-title {
+    font-size: 38px;
+    line-height: 1.24;
+    font-weight: 700;
+    color: #26272c;
+    margin-bottom: 20px;
+}
+
+.harmony-lead {
+    font-size: 16px;
+    line-height: 1.55;
+    color: #4a4a58;
+    margin-bottom: 32px;
+}
+
+.harmony-formats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    margin-bottom: 32px;
+}
+
+.format-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.format-icon {
+    font-size: 34px;
+    line-height: 1;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.format-icon--green {
+    color: #24ab70;
+}
+
+.format-icon--red {
+    color: #e4574e;
+}
+
+.format-text {
+    font-size: 14px;
+    line-height: 1.45;
+    font-weight: 500;
+    color: #2c2d32;
+}
+
+.harmony-note {
+    font-size: 15px;
+    line-height: 1.55;
+    color: #3a3a44;
+}
+
+.harmony-visual {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.harmony-img {
+    width: 100%;
+    max-width: 660px;
+    height: auto;
+    display: block;
+}
 /* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
 /* Адаптив для смартфонов до 550px */
 @media (max-width: 550px) {
@@ -663,5 +747,87 @@ margin-right: 160px;
         font-weight: 500;
         color: #5a596c;
     }
-    
+    /* +++++++++++++++++++++++++++++ */
+    .harmony-section {
+        background-color: #f4f2fc;
+        padding: 40px 0 28px;
+    }
+
+    .harmony-grid {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+
+    .harmony-content {
+        width: 100%;
+        flex: none;
+    }
+
+    .harmony-title {
+        font-size: 22px;
+        line-height: 1.28;
+        font-weight: 700;
+        color: #26272c;
+        text-align: center;
+        max-width: 320px;
+        margin: 0 auto 14px;
+    }
+
+    .harmony-lead {
+        font-size: 13px;
+        line-height: 1.5;
+        color: #5c5c6b;
+        text-align: center;
+        max-width: 320px;
+        margin: 0 auto 24px;
+    }
+
+    .harmony-formats {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        max-width: 320px;
+        margin: 0 auto 20px;
+    }
+
+    .format-item {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+    }
+
+    .format-icon {
+        font-size: 36px;
+        line-height: 1;
+        flex-shrink: 0;
+    }
+
+    .format-text {
+        font-size: 13px;
+        line-height: 1.45;
+        font-weight: 600;
+        color: #2c2d32;
+        text-align: left;
+    }
+
+    /* На мобильном макете этот абзац скрыт, но если оставляешь — выравниваем по центру */
+    .harmony-note {
+        display: none;
+    }
+
+    .harmony-visual {
+        width: 100%;
+        flex: none;
+        display: flex;
+        justify-content: center;
+    }
+
+    .harmony-img {
+        width: 100%;
+        max-width: 360px;
+        height: auto;
+        display: block;
+    }
 }
