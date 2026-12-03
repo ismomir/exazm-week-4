@@ -350,6 +350,41 @@ margin-right: 160px;
     color: #7c7b8e;
 }
 
+/* +++++++++++++++++++++++++++++++++++++ */
+
+.benefits-grid {
+    margin-top: 48px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 36px;
+    row-gap: 56px;
+    align-items: end;
+}
+
+.benefit-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.benefit-img {
+    max-width: 170px;
+    max-height: 155px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 22px;
+}
+
+.benefit-text {
+    font-size: 16px;
+    line-height: 1.4;
+    font-weight: 500;
+    color: #5a596c;
+}
+
 
 /* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
 /* Адаптив для смартфонов до 550px */
@@ -385,6 +420,7 @@ margin-right: 160px;
         font-size: 11px;
         line-height: 1.25;
         max-width: 120px;
+        
     }
 
     /* Скрываем лишние элементы шапки и горизонтальное меню */
@@ -602,6 +638,30 @@ margin-right: 160px;
         color: #7c7b8e;
         max-width: 320px;
         margin: 0 auto;
+    }
+    /* ++++++++++++++++++++++++++++++ */
+    .benefits-grid {
+        display: grid;
+        margin-top: 28px;
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 16px;
+        row-gap: 32px;
+        align-items: center;
+        justify-items: center;
+        
+    }
+
+    .benefit-img {
+        max-width: 112px;
+        max-height: 105px;
+        margin-bottom: 12px;
+    }
+
+    .benefit-text {
+        font-size: 13px;
+        line-height: 1.38;
+        font-weight: 500;
+        color: #5a596c;
     }
     
 }
