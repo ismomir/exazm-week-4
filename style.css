@@ -955,6 +955,50 @@ margin-right: 160px;
     height: auto;
     display: block;
 }
+/* ++++++++++++++++++++++++++ */
+.site-footer {
+    width: 100%;
+    background-color: #7c7198;
+    padding: 26px 0;
+    color: rgba(255, 255, 255, 0.72);
+    overflow-x: clip;
+}
+
+.footer-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.footer-requisites {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 36px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.footer-social-link {
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 12px 6px 12px 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    font-size: 15px;
+}
 /* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
 /* Адаптив для смартфонов до 550px */
 @media (max-width: 550px) {
@@ -1649,6 +1693,44 @@ margin-right: 160px;
     /* На этом мобильном макете девочка скрыта */
     .world-visual {
         display: none;
+    }
+    /* +++++++++++++++++++++++++++++ */
+    /* тамоммммммммммммммммммммм */
+    .site-footer {
+        width: 100%;
+        padding: 36px 0 38px;
+        overflow-x: clip;
+    }
+
+    .footer-row {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 26px;
+    }
+
+    .footer-requisites {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 8px;
+        font-size: 13px;
+        line-height: 1.45;
+        color: rgba(255, 255, 255, 0.72);
+    }
+
+    .footer-socials {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .footer-social-link {
+        width: 38px;
+        height: 38px;
+        border-radius: 12px;
+        border-color: rgba(255, 255, 255, 0.42);
+        font-size: 15px;
     }
 }
 }
