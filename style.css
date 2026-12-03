@@ -577,7 +577,7 @@ margin-right: 160px;
     border-radius: 10px 38px 10px 24px;
     font-size: 15px;
     font-weight: 500;
-    cursor: pointer;
+    
     box-shadow: 0 10px 24px rgba(24, 140, 90, 0.28);
 }
 
@@ -689,6 +689,77 @@ margin-right: 160px;
     padding: 16px 38px;
     border-radius: 40px 10px 40px 10px;
     box-shadow: 0 10px 22px rgba(239, 87, 75, 0.25);
+}
+
+/* +++++++++++++++++++++++++++++++++ */
+
+.author-section {
+    background-color: #f4f2fc;
+    padding: 40px 0 72px;
+}
+
+.author-box {
+    background-color: #e6e2fa;
+    border-radius: 36px 36px 110px 36px;
+    padding: 48px 64px 0 48px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.author-visual {
+    flex: 0 0 42%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.author-img {
+    width: 100%;
+    max-width: 410px;
+    height: auto;
+    display: block;
+}
+
+.author-content {
+    flex: 1;
+    padding-bottom: 56px;
+}
+
+.author-title {
+    font-size: 38px;
+    line-height: 1.22;
+    font-weight: 700;
+    color: #26272c;
+    margin-bottom: 22px;
+}
+
+.author-text {
+    font-size: 14px;
+    line-height: 1.55;
+    color: #4a4a58;
+    margin-bottom: 18px;
+}
+
+.author-text strong {
+    font-weight: 600;
+    color: #26272c;
+}
+
+.author-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    background-color: #5645f5;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 15px 42px;
+    border-radius: 10px 34px 10px 34px;
+    box-shadow: 0 10px 22px rgba(86, 69, 245, 0.25);
 }
 /* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
 /* Адаптив для смартфонов до 550px */
@@ -1191,8 +1262,62 @@ margin-right: 160px;
         width: 100%;
         height: 54px;
         padding: 0 24px;
-        border-radius: 10px 34px 10px 24px;
+        border-radius: 10px 34px 10px 34px;
         font-size: 15px;
+    }
+/* +++++++++++++++++++++++++++++++++++++++ */
+    .author-section {
+        background-color: #EAE7FF;
+        padding: 28px 0 40px;
+    }
+
+    .author-box {
+        background-color: transparent;
+        border-radius: 0;
+        padding: 0;
+        display: block;
+    }
+
+    /* На этом мобильном макете картинка с девушкой скрыта */
+    .author-visual {
+        display: none;
+    }
+
+    .author-content {
+        width: 100%;
+        padding-bottom: 0;
+    }
+
+    .author-title {
+        font-size: 22px;
+        line-height: 1.28;
+        font-weight: 700;
+        color: #26272c;
+        max-width: 260px;
+        margin-bottom: 16px;
+    }
+
+    .author-text {
+        font-size: 13px;
+        line-height: 1.52;
+        color: #4a4a58;
+        margin-bottom: 16px;
+    }
+
+    .author-text strong {
+        font-weight: 600;
+        color: #26272c;
+    }
+
+    .author-btn {
+        display: flex;
+        width: 80%;
+        height: 54px;
+        padding: 0 24px;
+        margin-top: 22px;
+        border-radius: 10px 44px 10px 36px;
+        font-size: 15px;
+        font-weight: 500;
     }
 }
 }
